@@ -1,0 +1,30 @@
+@media screen and (min-width : 1400px ) {
+    #projects-items-container {
+        grid-template-columns: unset !important;
+        column-gap: 20px !important ;
+        grid-template-areas: 
+            "project-one project-two project-two"
+            "project-one project-three project-four"
+        ;
+    }
+    .projects-item:nth-of-type(1){
+        grid-area: project-one;
+        height: auto ;
+    }
+    .projects-item:nth-of-type(2){
+        grid-area: project-two;
+    }
+    .projects-item:nth-of-type(3){
+        grid-area: project-three;
+    }
+    .projects-item:nth-of-type(4){
+        grid-area: project-four;
+    }
+    /* .projects-item:nth-of-type(1) {
+        height: auto ;
+        grid-row-start: 2 span;
+    }
+    .projects-item:nth-of-type(2) {
+        grid-column-start: 2 span;
+    } */
+}

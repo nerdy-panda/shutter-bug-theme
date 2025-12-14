@@ -1,0 +1,70 @@
+@import url("Md.css");
+@import url("Lg.css");
+#skills {
+    background-color: var(--color-primary-4) ;
+}
+#skills-container {
+    display: grid ;
+    grid-template-columns: 1fr ;
+    grid-template-rows: max-content;
+    row-gap: 20px;
+}
+#skills-column-container {
+    display: grid ;
+    grid-template-columns: 1fr;
+    grid-template-rows: max-content ;
+    column-gap: 24px ;
+    row-gap: 32px ;
+}
+.skills-column {
+    display: grid ;
+    grid-template-columns: 1fr ;
+    grid-template-rows: repeat(2,max-content);
+    row-gap: 28px;
+}
+.skill-column-title {
+    color: var(--color-primary-1);
+    font-size: 30px;
+    margin: 0 ;
+
+}
+.skill-item {
+    display: grid ;
+    grid-template-columns: repeat(2,1fr) ;
+    grid-template-rows: repeat(2,max-content);
+}
+.skill-items-container {}
+.skill-item {
+    row-gap: 12px ;
+}
+.skill-item-title{
+    text-indent: 20px ;
+    text-transform: capitalize ;
+}
+.skill-item-total {
+    direction: ltr ;
+    justify-self: end;
+
+}
+.skill-item-title , 
+.skill-item-total {
+    margin: unset ;
+    font-size: 18px;
+    font-weight: normal ;
+}
+.skill-item-progress {
+    direction: ltr ;
+    height: 16px ;
+    display: grid ;
+    grid-template-columns: 1fr ;
+    grid-template-rows: 1fr ;
+    grid-column-start: 2 span ;
+    position: relative ;
+    background-color: white ;
+    border-radius: 20px;
+}
+.skilld-item-progress-filled {
+    width: attr(data-percent %) ;
+    background-color: var(--color-primary-1);
+    border-radius: 20px;
+}

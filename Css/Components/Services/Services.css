@@ -1,0 +1,57 @@
+@import url("Sm.css");
+@import url("Lg.css");
+@import url("Xxl.css");
+#services {
+    background-color: var(--color-grey-3);
+}
+#services-container {
+    display: grid ;
+    grid-template-columns: 1fr;
+    grid-template-rows: max-content max-content;
+    row-gap: 32px;
+}
+#services-item-container {
+    display: grid ;
+    grid-template-columns: var(--col-11);
+    grid-auto-flow: row ;
+    justify-content: center ;
+    row-gap: 32px ;
+}
+.service-item {
+    display: grid ;
+    grid-template-columns: 1fr ;
+    grid-template-rows: max-content max-content ;
+    row-gap: 6px;
+    justify-items: center ;
+    background-color: white ;
+    box-shadow: var(--light-shadow);
+    padding: 26px 32px;
+    box-sizing: border-box ;
+    border-radius: 12px ;
+    transition-property: background-color , color  ;
+    transition-duration: 365ms  ;
+    transition-timing-function: ease-in ;
+}
+.service-item:hover {
+    color : white ;
+    background-color: var(--color-primary-2);
+}
+.service-item-title {
+    font-size: 18px;
+}
+.service-item-title::after {
+    bottom: -20px;
+    transition: background-color 365ms ease-in  ;
+}
+.service-item:hover .service-item-title::after {
+    background-color: white ;
+}
+.service-item-describer {
+    color: var(--color-grey-2);
+    line-height: 2.2 ;
+    text-align: center ;
+    transition: color 365ms ease-in  ;
+}
+.service-item:hover .service-item-describer{
+    color: white ;
+}

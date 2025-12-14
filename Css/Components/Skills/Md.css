@@ -1,0 +1,6 @@
+@media screen and (min-width : 768px ) {
+    #skills-column-container {
+        width: var(--col-11);
+        justify-self: center;
+    }    
+}

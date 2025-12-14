@@ -1,0 +1,9 @@
+export const NAV_SELECTOR : string = "#page-header";
+export const NAV_STICKY_CLASS : string = "sticky-nav";
+export const HAMBURGER_OPENER_SELECTOR = "#mobile-menu-opener";
+export const HAMBURGER_CLOSER_SELECTOR = "#mobile-menu-closer";
+export const HAMBURGER_OPEN_CLASSNAME  = "open-aside";
+export const HAMBURGER_MENU_SELECTOR = "#page-aside";
+export const SKILL_PROGRESS_QUERY_SELECTOR = ".skill-item-progress";
+export const SKILL_PROGRESS_FILLED_QUERY_SELECTOR = ".skilld-item-progress-filled"
+export const SKILL_PROGRESS_PERCENT_ATTRIBUTE = "data-percent";

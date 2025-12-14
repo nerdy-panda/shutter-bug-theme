@@ -1,0 +1,5 @@
+body {
+    direction: rtl ;
+    font-family: "vazir-medium";
+    color : var(--color-grey-1) ;
+}

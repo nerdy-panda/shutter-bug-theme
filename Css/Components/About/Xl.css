@@ -1,0 +1,5 @@
+@media screen and (min-width : 1200px) {
+    #about-container {
+        column-gap: 10% !important;
+    }
+}

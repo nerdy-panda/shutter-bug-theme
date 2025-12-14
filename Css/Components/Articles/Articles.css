@@ -1,0 +1,122 @@
+@import url("Sm.css");
+@import url("Md.css");
+@import url("Xl.css");
+#articles {
+    background-color: var(--color-grey-3);
+}
+#articles-container{
+    display: grid ;
+    grid-template-columns: 1fr ;
+    grid-template-rows: repeat(2,max-content);
+    row-gap: 26px ;
+}
+#articles-items-container {
+    display: grid ;
+    grid-template-columns: 1fr ;
+    grid-auto-flow: row ;
+    column-gap: 22px ;
+    row-gap: 32px ;
+}
+.article-item {
+    position: relative ;
+    display: grid ;
+    grid-template-columns: 1fr ;
+    grid-template-rows: repeat(2,max-content);
+    perspective: 1500px;
+}
+.article-front-container {
+    display: grid ;
+    grid-template-columns: 1fr ;
+    grid-template-rows: repeat(3,max-content);
+    box-shadow: var(--light-shadow);
+    background-color: white ;
+    border-radius: 14px ;
+    transition: transform 750ms ease-in;
+    backface-visibility: hidden;
+}
+
+.article-item:hover>.article-front-container {
+    transform: rotateY(-180deg);
+}
+.article-front-container>header {
+    height: 222px ;
+}
+.article-front-container>header>img {
+    width: 100% ;
+    height: 100% ;
+    border-radius: 14px 14px 0 0;
+    object-fit: cover;
+}
+.article-front-container>main {
+    display: grid ;
+    grid-template-columns: 1fr ;
+    grid-template-rows: repeat(2,max-content);
+    box-sizing: border-box ;
+    padding: 0 18px;
+}
+.article-item-title {
+    font-size: 20px;
+}
+.article-item-summary {
+    line-height: 2;
+    color: var(--color-grey-2);
+    text-align: center;
+    margin: unset ;
+}
+.article-front-container>footer {
+    display: grid ;
+    grid-template-columns: repeat(2,max-content);
+    grid-template-rows: max-content;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box ;
+    padding: 12px 18px ;
+}
+.article-author {
+    display: grid ;
+    grid-template-columns: repeat(2,max-content);
+    grid-template-rows: max-content ;
+    column-gap: 8px ;
+}
+.article-author-thumbnail-container {
+    display: block ;
+    width: 32px;
+    height: 32px ;
+}
+.article-author-thumbnail {
+    width: 100% ;
+    height: 100% ;
+    border-radius: 100%;
+}
+.article-author-name {
+    margin: unset;
+    align-self: center ;
+}
+.article-author-name>a {
+    text-decoration: none ;
+    color: inherit ;
+    font-size: 14px ;
+}
+.article-behind-container {
+    width: 100% ;
+    height: 100% ;
+    position: absolute ;
+    top: 0 ;
+    left: 0 ;
+    display: grid ;
+    grid-template-columns: max-content ;
+    grid-template-rows: max-content ;
+    justify-content: center ;
+    align-content: center ;
+    background-color: var(--color-primary-5);
+    border-radius: 14px ;
+    transform: rotateY(180deg);
+    transition: all 750ms ease-in;
+    backface-visibility: hidden;
+}
+.article-item:hover>.article-behind-container {
+    transform: rotateY(0deg);
+}
+.article-readmore-button {
+    text-decoration: none ;
+}

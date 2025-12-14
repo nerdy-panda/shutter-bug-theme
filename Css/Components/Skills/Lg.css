@@ -1,0 +1,6 @@
+@media screen and (min-width : 992px ) {
+    #skills-column-container {
+        width: 100% !important;
+        grid-template-columns: 1fr 1fr !important;
+    }
+}

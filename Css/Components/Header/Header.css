@@ -1,0 +1,65 @@
+@import url("Lg.css");
+
+#page-header {
+    height: 70px ;
+    background-color: var(--color-primary-5);
+    
+}
+#page-header-container {
+    height: inherit ;
+    display: grid ;
+    grid-template-columns: max-content 1fr max-content;
+    justify-items: end ;
+    /* column-gap: 20px; */
+}
+#brand {}
+#brand>h1 {
+    height: 100% ;
+    margin: unset ;
+
+}
+#brand>h1>a {
+    display: block ;
+    height: 100%;
+    padding: 16px 18px ;
+    padding-right: unset ;
+    box-sizing: border-box ;
+    color: inherit ;
+    text-decoration: none ;
+}
+#header-nav {
+    display: none ;
+}
+#header-nav>ul {
+    height: 100% ;
+    display: grid ;
+    grid-auto-flow: column ;
+    column-gap: 14px ;
+    margin : unset ; 
+    padding : unset ; 
+}
+#header-nav>ul>li {
+    list-style: none ;
+} 
+#header-nav>ul>li>a {
+    display: block;
+    height: 100%;
+    padding: 26px 14px;
+    box-sizing: border-box;
+    text-decoration: none;
+    color: var(--color-grey-1) ;
+    transition: color 122ms ease-in;
+}
+#header-nav>ul>li>a:hover {
+    color: var(--color-primary-4) ;
+}
+#mobile-menu-opener {
+    align-self: center ;
+    cursor: pointer ;
+    
+}
+#mobile-menu-opener i {
+    font-size: 26px ;
+    color : var(--color-primary-2);
+}
+

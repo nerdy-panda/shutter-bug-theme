@@ -1,0 +1,17 @@
+@media screen and (max-width : 575px ) {
+    #message-container {
+        row-gap: 10px !important;
+        padding: 10px 24px 132px 24px !important;
+    }
+    #message-title {
+        font-size: 16px !important;
+    }
+    #message-describer {
+        font-size: 14px;
+        line-height: 1.2;
+    }
+    #message-button {
+        font-size: 15px;
+        padding: 12px;
+    }
+}

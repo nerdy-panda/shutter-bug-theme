@@ -1,0 +1,8 @@
+@media screen and (min-width : 992px) {
+    #header-nav {
+        display: block !important ;
+    }
+    #mobile-menu-opener {
+        display: none !important ;
+    }
+}

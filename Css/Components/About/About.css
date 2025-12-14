@@ -1,0 +1,34 @@
+@import url("Lg.css");
+@import url("Xl.css");
+#about-container {
+    padding: 40px 0;
+    display : grid ;
+    grid-template-rows: max-content max-content ;
+    row-gap: 40px ;
+}
+#about-image-container {
+    width: 350px ;
+    height: 480px ;
+    justify-self: center;
+}
+#about-title {
+    width: max-content ;
+    font-size: 30px ;
+}
+#about-title::after {
+    width: 55% ;
+    right: 0 ;
+    transform: unset ;
+}
+.about-describe {
+    color: var(--color-grey-2);
+    line-height: 2;
+    font-size: 16px;
+}
+.about-describe:first-of-type {
+    margin-top: 42px;
+}
+#about-link {
+    margin-top: 10px ;
+    text-decoration: none ;
+}

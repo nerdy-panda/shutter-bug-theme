@@ -1,0 +1,9 @@
+@media screen and (min-width : 1400px) {
+    #services-item-container {
+        grid-template-columns: repeat(3,1fr) !important;
+    }
+    .service-item:last-of-type {
+        grid-column-start: 2 ;
+        grid-column-end: 3;
+    }
+}

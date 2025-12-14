@@ -1,0 +1,61 @@
+@import url("Md.css");
+@import url("Lg.css");
+#hero {
+    height: calc(100vh - 70px) ;
+    background-color: var(--color-primary-5);
+}
+#hero-container {
+    height: 100% ;
+    display: grid ;
+    grid-template-columns: 1fr ;
+    grid-template-rows: 1fr ;
+}
+#hero-info {
+    display: grid;
+    grid-template-rows: repeat(4, max-content);
+    align-content: center;
+    justify-content: center;
+    row-gap: 36px;
+}
+#hero-title {
+    justify-self: start ;
+}
+#hero-title::after {
+    top : -18px ;
+    right: 0 ;
+    transform: unset ;
+}
+#hero-title, #hero-describe {
+    margin: unset ;
+}
+#hero-info-button {
+    justify-self: start;
+    text-decoration: none;
+
+}
+#hero-social-links {
+    display: grid;
+    grid-auto-flow: column ;
+    justify-content: start;
+    justify-self: start;
+    column-gap: 35px ;
+    padding: unset ;
+    margin: unset ;
+    direction: ltr ;
+}
+#hero-social-links>li {
+    list-style: none ;
+}
+#hero-social-links>li>a>i {
+    color: var(--color-grey-1);
+    transition: color 150ms ease-in ;
+}
+#hero-social-links>li:hover>a>i {
+    color: var(--color-primary-2);
+}
+#hero-social-links>li>a>i {
+    font-size: 30px ;
+}
+#hero-image-container {
+    display: none ;
+}

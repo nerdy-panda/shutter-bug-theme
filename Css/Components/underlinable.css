@@ -1,0 +1,13 @@
+.underlineable {
+    position: relative ;
+}
+.underlineable::after {
+    position: absolute ;
+    width: 45%;
+    height: 3px ;
+    bottom: -14px ;
+    right: 50%;
+    transform: translateX(50%);
+    content: "";
+    background-color: var(--color-primary-2) ;
+}

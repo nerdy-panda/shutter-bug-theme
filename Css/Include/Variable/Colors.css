@@ -1,0 +1,84 @@
+:root {
+    --color-white-1 : #ffffff ; 
+    --color-white-2 :  #f4f4f4 ;
+    --color-white-3 : #f1f1f1 ;
+    --color-white-4 : #f6f6f6;
+    --color-white-5 : rgb(245, 245, 250);
+    --color-white-6 : #f5f5fa ;
+    --color-white-7 : #f9f9f9 ;
+    --color-white-8 : #f5f5f5 ;
+
+    --color-black-1 : #8f8f8f ;
+    --color-black-2 : #2C3E50 ;
+    --color-black-3 : #4d4d4d;
+    --color-black-4 : rgb(34, 44, 62);
+
+    --color-purple-1 :  #7254ff30;
+    --color-purple-2 : #6100E9;
+    --color-purple-3 : rgb(99, 102, 241);
+    --color-purple-4 : #7254ff;
+    --color-purple-5 : #8281f6  ;
+    --color-purple-6 : rgb(143, 103, 251) ;
+    --color-purple-7 : rgb(108, 64, 248);
+    --color-purple-8 : rgb(136, 5, 228); 
+    --color-purple-9: rgb(120, 1, 187);
+    --color-purple-10: rgb(115, 49, 243);
+    --color-purple-11: rgb(134, 50, 249);
+    --color-purple-12: rgb(133, 74, 233);
+    --color-purple-13: rgb(110, 60, 192);
+    --color-purple-14: rgb(124, 142, 242);
+    --color-purple-15 : #7F00FF; 
+    --color-purple-16 : #7370FF ; 
+
+    --color-blue-1 : #bde5f8;
+    --color-blue-2 : #21a1ff ;
+    --color-blue-3 : #45a9ff ;
+    --color-blue-4 : #5887fe ;
+    --color-blue-5 : rgb(59, 130, 246) ;
+    --color-blue-6 :  #00529b;
+    --color-blue-7: rgb(1, 57, 215);
+    --color-blue-8: rgb(77, 198, 252);
+    --color-blue-9 : #4585F2 ; 
+    --color-blue-10: rgb(43, 59, 253);
+    --color-blue-11: rgb(13, 113, 214);
+
+    --color-red-1 : #ffd2d2 ;
+    --color-red-2 : #f66482 ;
+    --color-red-3 : #c4000c  ;
+    --color-red-4: rgb(240, 127, 136);
+    --color-red-5: rgb(216, 32, 63);
+    --color-red-6: rgb(218, 89, 132);
+
+    --color-green-1 : #bff2d5 ;
+    --color-green-2 : rgb(16, 185, 129) ;
+    --color-green-3 : #5cb85c ;
+    --color-green-4 : #4f8a10 ;
+    --color-green-4: rgb(42, 133, 122);
+    --color-green-5: rgb(63, 228, 129);
+    --color-green-6: rgb(70, 207, 165);
+    --color-green-7: rgb(31, 229, 162);
+    --color-green-8: rgb(69, 231, 201);
+    --color-green-9: rgb(19, 189, 73);
+    --color-green-10 : #0DBD8B ; 
+    --color-green-11 : rgb(10, 181, 78);
+    --color-green-12: rgb(69, 141, 144);
+    --color-green-13: rgb(31, 166, 195);
+
+    --color-orange-1 : #fde584 ;
+    --color-orange-2 : rgb(251, 191, 36) ;
+    --color-orange-3 : #f0ad4e;
+    --color-orange-4 : #9f6000 ;
+    --color-orange-5: rgb(240, 149, 41);
+    --color-orange-6 : #F99326 ; 
+
+    --color-grey-1: #102a42;
+    --color-grey-2: #617d98;
+    --color-grey-3: rgb(241, 245, 248);
+
+    --color-primary-1: #2f3e46;
+    --color-primary-2: #354f52;
+    --color-primary-3: #52796f;
+    --color-primary-4: #84a98c;
+    --color-primary-5: #cad2c5;
+    --aside-color : rgba(241, 245, 248,0.9);
+}

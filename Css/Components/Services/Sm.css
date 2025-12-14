@@ -1,0 +1,5 @@
+@media screen and (max-width : 575px ) {
+    .serivce-item-describer {
+        padding: 26px 20px !important;
+    }
+}

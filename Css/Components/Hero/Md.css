@@ -1,0 +1,29 @@
+@media screen and (min-width : 768px ) {
+    #hero-container {
+        grid-template-columns: 1fr 1fr !important;
+    }
+    #hero-image-container {
+        position: relative;
+        display: grid !important;
+        grid-template-columns: 1fr ;
+        grid-template-rows: 1fr ;
+        justify-items: left;
+        align-self: center ;
+    }
+    #hero-image-container>.borderable-image {
+        position: relative;
+        width: 90% ;
+        height: 480px ;
+    }
+    #hero-image-container>.borderable-image>img {
+        position: relative ;
+        width: 100% ;
+        height: 100% ;
+        border-radius: 15px;
+    }
+    #hero-image-container>.borderable-image>img {
+        width: 100% ;
+        height: 100% ;
+    }
+
+}

@@ -1,0 +1,9 @@
+.section-title-container {
+    display: grid;
+    grid-template-columns: max-content;
+    grid-template-rows: max-content;
+    justify-content: center;
+}
+.section-title {
+    font-size: 30px ;
+}

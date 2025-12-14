@@ -1,0 +1,31 @@
+@import url("Class/Font-Classes.css");
+@import url("Class/Grids.css");
+@import url("Class/Colors.css");
+@import url("Class/Backgrounds.css");
+@import url("Class/Boxshadows.css");
+
+.container {
+    width: var(--col-10);
+    margin: 0 auto ;
+}
+.sticky-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    backdrop-filter: blur(4px);
+    box-shadow: var(--light-shadow);
+    animation-name: bounce;
+    animation-name: backInDown;
+    animation-name: slideInDown;
+    animation-name: fadeInDown;
+    animation-duration: 1s;
+    background-color: rgba(202, 210, 197, 0.9) !important;
+    z-index: 1;
+}
+.open-aside {
+    left : 0 !important; 
+}
+.section {
+    padding: 40px 0;
+}
